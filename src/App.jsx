@@ -14,7 +14,7 @@ export default function App() {
 
             <div className="flex gap-4">
               <Link to="/inventory">Inventory</Link>
-              <Link to="/instapay">InstaPay4</Link>
+              <Link to="/instapay">InstaPay</Link>
             </div>
           </div>
         </div>
